@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f2e9d7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#161210" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><script>
+      (function () {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+          return match ? decodeURIComponent(match[1]) : null;
+        }
+        try {
+          var saved = getCookie('cngov_theme') || localStorage.getItem('cngov-theme') || 'system';
+          var dark = saved === 'dark' || (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          var size = getCookie('cngov_size') || localStorage.getItem('cngov-reading-size');
+          if (size) document.documentElement.style.setProperty('--reading-size', size + 'px');
+        } catch (e) {}
+      })();
+    </script><title>《孙子兵法》为什么反复讲“不打”？ · 说法 · 千金散</title> <meta name="description" content="一部兵书却反复强调不战，看似矛盾。本文说明《孙子兵法》讲的不是和平主义，而是成本计算：伐谋、伐交优先于伐兵与攻城，不战而屈人之兵追求的是胜利而非战斗。文章把慎战读回战争的后勤、财政与信息机制，说明“不打”其实是理性决策的结论。"> <meta name="robots" content="index, follow, max-image-preview:large"> <link rel="canonical" href="https://ideas.cngov.org/sunzi-avoiding-battle/"> <link rel="alternate" hreflang="zh-CN" href="https://ideas.cngov.org/sunzi-avoiding-battle/"><link rel="alternate" hreflang="en-US" href="https://ideas.cngov.org/en/sunzi-avoiding-battle/"><link rel="alternate" hreflang="x-default" href="https://ideas.cngov.org/sunzi-avoiding-battle/"> <meta property="og:type" content="article"> <meta property="og:site_name" content="千金散 · 说法"> <meta property="og:title" content="《孙子兵法》为什么反复讲“不打”？ · 说法 · 千金散"> <meta property="og:description" content="一部兵书却反复强调不战，看似矛盾。本文说明《孙子兵法》讲的不是和平主义，而是成本计算：伐谋、伐交优先于伐兵与攻城，不战而屈人之兵追求的是胜利而非战斗。文章把慎战读回战争的后勤、财政与信息机制，说明“不打”其实是理性决策的结论。"> <meta property="og:url" content="https://ideas.cngov.org/sunzi-avoiding-battle/"> <meta property="og:locale" content="zh_CN">  <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:title" content="《孙子兵法》为什么反复讲“不打”？ · 说法 · 千金散"> <meta name="twitter:description" content="一部兵书却反复强调不战，看似矛盾。本文说明《孙子兵法》讲的不是和平主义，而是成本计算：伐谋、伐交优先于伐兵与攻城，不战而屈人之兵追求的是胜利而非战斗。文章把慎战读回战争的后勤、财政与信息机制，说明“不打”其实是理性决策的结论。">  <meta property="article:published_time" content="2026-12-02T00:00:00.000Z"> <meta property="article:modified_time" content="2026-12-02T00:00:00.000Z"> <meta name="generator" content="Astro"> <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"千金散 · 说法","url":"https://ideas.cngov.org","inLanguage":"zh-CN"},{"@context":"https://schema.org","@type":"Article","headline":"《孙子兵法》为什么反复讲“不打”？","description":"一部兵书却反复强调不战，看似矛盾。本文说明《孙子兵法》讲的不是和平主义，而是成本计算：伐谋、伐交优先于伐兵与攻城，不战而屈人之兵追求的是胜利而非战斗。文章把慎战读回战争的后勤、财政与信息机制，说明“不打”其实是理性决策的结论。","datePublished":"2026-12-02T00:00:00.000Z","dateModified":"2026-12-02T00:00:00.000Z","inLanguage":"zh-CN","author":{"@type":"Organization","name":"Qianjin San"},"publisher":{"@type":"Organization","name":"Qianjin San"}}]</script><link rel="stylesheet" href="/_astro/BaseLayout.DvvBNoWh.css"></head> <body> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header" id="siteHeader"> <div class="header-inner"> <a class="brand" href="https://cngov.org/" aria-label="千金散，回主站"> <span class="brand-mark">千金散</span> <span class="brand-sub">Qianjin San</span> </a> <nav class="main-nav" aria-label="故事频道"> <a class="nav-link" href="https://throne.cngov.org/">龙椅</a><a class="nav-link" href="https://reform.cngov.org/">折腾</a><a class="nav-link" href="https://injustice.cngov.org/">背锅</a><a class="nav-link" href="https://war.cngov.org/">开战</a><a class="nav-link" href="https://empire.cngov.org/">散场</a><a class="nav-link" href="https://power.cngov.org/">当官</a><a class="nav-link" href="https://people.cngov.org/">局中人</a><a class="nav-link" href="https://ideas.cngov.org/" aria-current="page">说法</a><a class="nav-link" href="https://life.cngov.org/">过日子</a> </nav> <div class="header-actions"> <a class="icon-btn channels-btn" href="https://cngov.org/#channels" aria-label="全部频道"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </a> <a class="icon-btn" href="/search/" aria-label="搜索"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> </a> <a class="icon-btn lang-btn" href="/en/sunzi-avoiding-battle/" hreflang="en" aria-label="Switch to English"> EN </a> <button class="icon-btn" type="button" id="themeToggle" aria-label="切换明暗"> <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg> </button> </div> </div> </header> <script>
+  (function () {
+    const header = document.getElementById('siteHeader');
+    const toggle = document.getElementById('themeToggle');
+    const sun = toggle && toggle.querySelector('.icon-sun');
+    const moon = toggle && toggle.querySelector('.icon-moon');
+    const root = document.documentElement;
+
+    function paint() {
+      const dark = root.dataset.theme === 'dark';
+      if (sun) sun.style.display = dark ? 'none' : '';
+      if (moon) moon.style.display = dark ? '' : 'none';
+      if (toggle) toggle.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    }
+    paint();
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          localStorage.setItem('cngov-theme', next);
+          var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+          document.cookie = 'cngov_theme=' + next + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+        } catch (e) {}
+        paint();
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 24);
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script> <main id="main">  <div class="progress" id="readingProgress"></div> <article class="article"> <div class="narrow"> <header class="article-head"> <div class="crumbs"> <a href="https://ideas.cngov.org/">说法</a> <span>/</span> <span>WC-370</span> <span>/</span> <span>china</span> <span>/</span><span>先秦</span> </div> <h1 class="article-title">《孙子兵法》为什么反复讲“不打”？</h1> <p class="article-hook">最好的胜利，是不必把仗打完。</p> <div class="article-meta"> <span class="tag">说法</span> <span>2026 年 12 月 2 日</span> <span>约 9 分钟</span> <span>5 条来源</span> </div> </header>  <div class="prose"> <h2 id="开场">开场</h2>
+<p>反常的是，一部兵书的核心主张竟然是尽量不打。之所以反常，是因为后人常把兵家想象成好战之徒，但孙子把战争视为失败链的末端——需要攻城，说明前面的手段都失败了。第二个反常是，不战而屈人之兵不是和平主义：目标仍然是要让对方屈服，只是用谋略、外交与威慑代替正面交战；它追求的是胜利，而不是战斗本身。第三个反常是，孙子一方面强调慎战，一方面又说兵者诡道，看似矛盾，其实统一于成本逻辑——正因为战争代价高，才要用情报与谋略降低不确定性，避免把结局交给运气。把这部书读成阴谋术大全，或读成反战宣言，都会丢掉它最核心的判断：战争是手段，不是目的；手段必须被成本约束。</p>
+<h2 id="那天">那天</h2>
+<p>孙武活动于春秋末期，战争已从贵族间的礼仪性冲突，转向国家之间的全面竞争。动员规模扩大，军队开始由平民组成，一场战争要消耗大量粮食、人力与时间。在这样条件下，打仗不再只是勇武的展示，而是国家资源的重度支出。君主与将领面对的问题也因此改变：如何用最小的代价达成政治目的？《孙子兵法》就是对这个问题的系统回答。它讨论地形、情报、用间、速度与后勤，把战争从道德竞技转化为可计算、可管理的工程。理解这个处境，就不会把不打读成软弱——孙子并不天真，他也讲诡道与突然性；他只是认为，一个成熟的决策者应当先算清楚：这一仗值不值得打，有没有不打也能达到目的的办法。</p>
+<h2 id="你可能以为">你可能以为</h2>
+<p>读《孙子兵法》，值得带走三个判断。第一，最高明的竞争是不通过正面冲突就达成目标，但这需要实力与信息作为前提；没有这两样，不打只是拖延，不是胜利。第二，把冲突当成成本而不是荣誉，是成熟决策的标志；当一个人或一个组织开始计算代价，而不是计较面子，判断力就已经提高了一层。第三，这是军事论著而非寓言，不要把不打读成反战口号——孙子的立场始终是：为了更少消耗地取胜，才要寻找战斗之外的路径。今天在商业、谈判与公共事务里，这套成本意识仍然有效：先问目标是什么，再问达成目标有几种路径，最后才问要不要硬碰。把顺序摆对，比懂得多少招式都重要。</p>
+<p>再补一层：孙子的慎战，最终依赖一种制度化的判断能力。什么时候该停手，不是凭勇气，也不是凭士气，而是凭对成本与目标的重新计算。一个只会下达进攻命令的决策体系，会把胜利等同于占领；而孙子提醒的是，占领之后能否守住、代价是否可承受，才是决定成败的部分。把战争纳入计算，等于把暴力交给判断而非冲动。这也是这部书越过春秋战场仍然有效的原因：任何高代价的行动，都需要有人负责回答值不值得。</p>
+<h2 id="往上翻">往上翻</h2>
+<p>《孙子兵法·始计篇》开篇说，战争是国家的大事，关系到生死存亡，不可不仔细考察。这是整部书的基调：先把战争当成一件极昂贵的事，再讨论怎么赢。《谋攻篇》给出更明确的排序：上策是攻击对方的谋划，其次是破坏对方的联盟，再次才是攻击军队，最下策是攻城；并提出“不战而屈人之兵”是最高明的胜利。《作战篇》则算细账，指出长期用兵会让百姓疲敝、财货枯竭。要说明文本性质：这不是寓言，而是一部结构严密的军事论著，各篇之间有清晰的论证推进。所谓反复讲不打，并不是反对战争本身，而是反对把战斗当成默认选项——战斗是最贵的一条路，只有在其他手段都失效时才该走。</p>
+<h2 id="原来如此">原来如此</h2>
+<p>孙子反复讲不打，背后是战争的资源逻辑与信息机制。战争的成本包括人力、粮食、装备与机会成本，这些都要由国家承担；长期用兵会掏空财政，使国家在别的战线上变得脆弱。因此军事决策必须被纳入财政与后勤的核算——这也是为什么《作战篇》谈消耗，《用间篇》谈情报：先有准确的信息，才有低成本的行动。知彼知己之所以重要，是因为情报不足时的交战本质上是赌博，而赌博的代价由国家承担。再深一层看，孙子完成了一次理性化：他把战争从贵族荣誉驱动的冲动行为，变成由君主与将领依据规则、信息和成本来决策的制度行为。何时打、在哪里打、打到什么程度停，都是可以讨论、可以计算的问题。这种转变，本身就是一种制度进步——它让暴力受到判断的约束，而不是被情绪支配。</p>
+<h2 id="可是">可是</h2>
+<p>可孙子不是和平主义者。他讲「不战」，是因为打仗太贵：粮草、兵员、时间、民心，都是成本。他的理想是「不战而屈人之兵」，不是「永不战」。如果必须打，他要的是最快、最省、最有把握的打法。</p>
+<h2 id="后来">后来</h2>
+<p>《孙子兵法》成了中国兵学的经典，也被翻译成多国文字，用于军事、外交、商业。可它也常被误读：有人把它当成「诡道」的教科书，忽略了它反复强调的「慎战」「先知」「后勤」。</p>
+<h2 id="且听下回">且听下回</h2>
+<p>下一个故事，换一个「用利害说服人」的场面：烛之武凭什么说退秦军？→《烛之武凭什么说退秦军？》</p> </div> <details class="evidence"> <summary>证据抽屉（展开看来源）</summary> <div class="evidence-body"> <ul> <li>《孙子兵法·始计篇》：兵者国之大事与慎战开端</li><li>《孙子兵法·谋攻篇》：不战而屈人之兵与伐谋伐交的次序</li><li>《孙子兵法·作战篇》：战争消耗与速胜论述</li><li>《左传》《国语》：春秋战争的动员与成本背景</li><li>先秦军事思想与战争经济史研究</li> </ul> <p class="note"> 来源是写作线索，不等于逐字引用。涉及争议处已在「可是」一节并列不同说法；引文与数字以原书为准。 </p> </div> </details> <section class="related"> <h2>相关故事</h2> <div class="related-list"> <a class="related-card" href="https://ideas.cngov.org/zhu-zhiwu/"> <span class="related-id">WC-371</span> <span> <span class="related-title" style="display:block">烛之武凭什么说退秦军？</span> <span class="related-reason" style="display:block">同写「不打」：《《孙子兵法》为什么反复讲“不打”？》看到的是最好的胜利，是不必把仗打完；《烛之武凭什么说退秦军？》把它推到另一面：说服的本质，是把自己的诉求翻译成对方的损益。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">说法</span> </a><a class="related-card" href="https://ideas.cngov.org/bianque-cai-huanhou/"> <span class="related-id">WC-372</span> <span> <span class="related-title" style="display:block">扁鹊见蔡桓公：一个医生为什么讲政治？</span> <span class="related-reason" style="display:block">同写「不打」：《《孙子兵法》为什么反复讲“不打”？》看到的是最好的胜利，是不必把仗打完；《扁鹊见蔡桓公：一个医生为什么讲政治？》把它推到另一面：最危险的信号，是没人愿意把它说出口。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">说法</span> </a><a class="related-card" href="https://reform.cngov.org/preqin-money-circulation/"> <span class="related-id">WC-087</span> <span> <span class="related-title" style="display:block">先秦的货币如何流通？</span> <span class="related-reason" style="display:block">同写「不打」：《《孙子兵法》为什么反复讲“不打”？》看到的是最好的胜利，是不必把仗打完；《先秦的货币如何流通？》把它推到另一面：货币先有形状，后有统一。两篇对读，能看见同一机制在不同处境里的两种走法。</span> </span> <span class="related-theme">折腾</span> </a> </div> </section> <p class="correction"> 故事讲错了？ <a href="mailto:hello@cngov.org?subject=%5BWC-370%5D%20%E7%BA%A0%E9%94%99">告诉我们</a>
+· WC-370 </p> </div> </article>   </main> <footer class="site-footer"> <div class="container"> <div class="footer-top"> <div class="footer-brand"> <span class="brand-mark">千金散</span> <p> 千金散尽还复来。一个说书人的档案馆：人怎么拿到权力，又怎么失去它。 </p> </div> <div class="footer-cols"> <div class="footer-col"> <h3>九个频道</h3> <a href="https://throne.cngov.org/">龙椅</a><a href="https://reform.cngov.org/">折腾</a><a href="https://injustice.cngov.org/">背锅</a><a href="https://war.cngov.org/">开战</a><a href="https://empire.cngov.org/">散场</a><a href="https://power.cngov.org/">当官</a><a href="https://people.cngov.org/">局中人</a><a href="https://ideas.cngov.org/">说法</a><a href="https://life.cngov.org/">过日子</a> </div> <div class="footer-col"> <h3>本站</h3> <a href="https://cngov.org/">主站</a> <a href="https://cngov.org/#channels">频道地图</a> <a href="/search/">搜索</a> <a href="/me/">我的设置</a> <a href="/about/">关于</a> <a href="https://images.cngov.org/">图片站</a> </div> </div> </div> <div class="footer-bottom"> <span>© 2026 千金散 · 独立非政府网站，与任何政府机构无关。</span> <span>图片来源、授权与 AI 提示词在图片站公开可查。</span> </div> </div> </footer> <nav class="bottom-nav" aria-label="主要导航"> <a class="bottom-item" href="https://cngov.org/"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg> <span>今日</span> </a> <a class="bottom-item" href="https://cngov.org/#channels"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> <span>频道</span> </a> <a class="bottom-item" href="/search/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></svg> <span>搜索</span> </a> <a class="bottom-item" href="https://cngov.org/#following"> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"></path></svg> <span>在追</span> </a> <a class="bottom-item" href="/me/"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path></svg> <span>我的</span> </a> </nav> <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {});
+        });
+      }
+    </script> <script>(function(){const storyId = "WC-370";
+const storyTitle = "《孙子兵法》为什么反复讲“不打”？";
+const storyUrl = "https://ideas.cngov.org/sunzi-avoiding-battle/";
+const storyTheme = "ideas";
+const storySlug = "sunzi-avoiding-battle";
+const storyLang = "zh";
+const storyThemeLabel = "说法";
+
+  (function () {
+    var bar = document.getElementById('readingProgress');
+    function update() {
+      var el = document.documentElement;
+      var max = el.scrollHeight - el.clientHeight;
+      if (bar) bar.style.width = (max > 0 ? (el.scrollTop / max) * 100 : 0) + '%';
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+
+    try {
+      var items = JSON.parse(localStorage.getItem('cngov-following') || '[]');
+      items = items.filter(function (item) { return item.id !== storyId; });
+      items.unshift({
+        id: storyId,
+        title: storyTitle,
+        url: storyUrl,
+        theme: storyTheme,
+        themeLabel: storyThemeLabel,
+        readAt: new Date().toISOString().slice(0, 10),
+      });
+      localStorage.setItem('cngov-following', JSON.stringify(items.slice(0, 20)));
+    } catch (e) {}
+
+    try {
+      function getCookie(name) {
+        var match = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+        return match ? decodeURIComponent(match[1]) : null;
+      }
+      var trail = [];
+      try { trail = JSON.parse(getCookie('cngov_following') || '[]'); } catch (e) {}
+      trail = trail.filter(function (item) { return item.id !== storyId; });
+      trail.unshift({ id: storyId, theme: storyTheme, slug: storySlug, lang: storyLang, t: Date.now() });
+      var domain = location.hostname.endsWith('cngov.org') ? '; domain=.cngov.org' : '';
+      document.cookie = 'cngov_following=' + encodeURIComponent(JSON.stringify(trail.slice(0, 20))) + '; path=/; max-age=31536000; SameSite=Lax' + domain;
+    } catch (e) {}
+  })();
+})();</script> </body> </html>
