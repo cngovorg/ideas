@@ -5,8 +5,15 @@
     <link>https://ideas.cngov.org/en/</link>
     <description>A book, a sentence: how it changed a million minds, or silenced them.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:30:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:47:43 GMT</lastBuildDate>
     <atom:link href="https://ideas.cngov.org/en/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rapa Nui: Moai, Ecocide, and the Real Collapse</title>
+      <link>https://ideas.cngov.org/en/rapa-nui-moai-collapse/</link>
+      <guid isPermaLink="true">https://ideas.cngov.org/en/rapa-nui-moai-collapse/</guid>
+      <description>“Ecocide” is the most popular story about Rapa Nui. The evidence is messier: moai, rats, drought, disease, and slave raids all shaped the collapse.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Explained: Why Did Shinto Matter?</title>
       <link>https://ideas.cngov.org/en/shinto/</link>
@@ -418,13 +425,6 @@
       <link>https://ideas.cngov.org/en/islam-in-africa/</link>
       <guid isPermaLink="true">https://ideas.cngov.org/en/islam-in-africa/</guid>
       <description>Islam in Africa is the second most professed faith behind Christianity, practiced by about 33% of the population.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>A Closer Look: Why Did Traditional African religions Matter?</title>
-      <link>https://ideas.cngov.org/en/traditional-african-religions/</link>
-      <guid isPermaLink="true">https://ideas.cngov.org/en/traditional-african-religions/</guid>
-      <description>The beliefs and practices of African people are highly diverse and include various ethnic religions.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

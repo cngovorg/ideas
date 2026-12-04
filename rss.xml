@@ -5,8 +5,15 @@
     <link>https://ideas.cngov.org/</link>
     <description>一本书、一句话，怎么就让千万人改变了想法——或者闭上了嘴。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:30:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:47:45 GMT</lastBuildDate>
     <atom:link href="https://ideas.cngov.org/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>拉帕努伊：摩艾、生态自杀与真正的崩溃</title>
+      <link>https://ideas.cngov.org/rapa-nui-moai-collapse/</link>
+      <guid isPermaLink="true">https://ideas.cngov.org/rapa-nui-moai-collapse/</guid>
+      <description>“生态自杀”是拉帕努伊最流行的故事，但证据并不支持把它当成全部原因。摩艾、土地权、鼠患、疾病和掠奴，共同造成了人口崩溃。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>神道：输在哪一步</title>
       <link>https://ideas.cngov.org/shinto/</link>
@@ -418,13 +425,6 @@
       <link>https://ideas.cngov.org/islam-in-africa/</link>
       <guid isPermaLink="true">https://ideas.cngov.org/islam-in-africa/</guid>
       <description>根据 Afrobarometer 2016 年至 2023 年间的多次调查，伊斯兰教是非洲第二大信仰，仅次于基督教，约有 33% 的人口信奉伊斯兰教。尽管其他估计可能认为穆斯林人口占非洲大陆的比例接近 45%。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>非洲传统宗教是怎么变成正统的？</title>
-      <link>https://ideas.cngov.org/traditional-african-religions/</link>
-      <guid isPermaLink="true">https://ideas.cngov.org/traditional-african-religions/</guid>
-      <description>非洲人民的信仰和习俗高度多样化，包括各种民族宗教。一般来说，这些传统是口头的而不是圣经的，并通过叙事、歌曲、神话和节日从一代人传承到另一代人。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
